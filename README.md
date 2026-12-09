@@ -47,18 +47,27 @@
 - 包名 `com.m2.quiz`，versionCode 1，versionName 1.0，minSdk 21（Android 5.0）
 - 与 M9 刷题 App 包名不同，可同时安装
 
+### 题库文档（Word / Excel / CSV）
+`docs/` 目录下有同一份题库的三种文档，方便打印或二次整理：
+
+- [`docs/M2 民用航空器维修_题库.docx`](docs/M2%20民用航空器维修_题库.docx)：可打印版，含答案与解析
+- [`docs/M2 民用航空器维修_题库.xlsx`](docs/M2%20民用航空器维修_题库.xlsx)：可筛选表格
+- [`docs/题库.csv`](docs/题库.csv)：UTF-8 BOM 纯文本表格
+- [`docs/题库说明.txt`](docs/题库说明.txt)：题量统计与缺号检查
+
 ## 数据格式
 
-`data/questions.jsonl`，每行一题：
+`data/questions.jsonl`，每行一题（采集原始格式）：
 
 ```json
-{"n": 1, "q": "题干", "o": [["A","选项A"],["B","选项B"],["C","选项C"],["D","选项D"]], "a": "B", "x": "解析"}
+{"n": 1, "qtype": "单选题", "q": "题干", "options": ["A", "选项A", "B", "选项B", "C", "选项C", "D", "选项D"], "answer": "B", "analysis": "解析"}
 ```
 
 - `n`：题号（1-5793）
-- `o`：选项（字母 + 文本），一般 4 个
-- `a`：正确答案字母
-- `x`：解析
+- `qtype`：题型（本题库全部为单选题）
+- `options`：选项扁平数组，字母与文本交替出现
+- `answer`：正确答案字母
+- `analysis`：解析（可能为空）
 
 ## 自己构建
 
@@ -76,7 +85,8 @@ powershell -ExecutionPolicy Bypass -File tools/build-m2.ps1
 
 ```
 index.html            单文件网页（数据已内嵌）
-apk/M2刷题.apk  Android 安装包
+apk/M2刷题.apk         Android 安装包
+docs/                  题库文档（Word / Excel / CSV）
 data/questions.jsonl  题库原始数据（JSONL）
 tools/                采集 / 构建脚本
 ```

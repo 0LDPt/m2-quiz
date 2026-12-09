@@ -6,7 +6,7 @@
 
 ## 1. 无官方关联
 
-本项目由个人独立整理，与 **中国民用航空局（CAAC）**、民航局飞行标准司、各考点、**考试宝**（第三方题库平台）、任何培训机构、航空公司或维修单位**均无隶属、合作或授权关系**。本项目不代表上述任何机构的观点、标准或政策。
+本项目由个人独立整理，与 **中国民用航空局（CAAC）**、民航局飞行标准司、各考点、各第三方题库平台、任何培训机构、航空公司或维修单位**均无隶属、合作或授权关系**。本项目不代表上述任何机构的观点、标准或政策。
 
 ## 2. 内容来源与版权
 
@@ -43,4 +43,4 @@
 
 # Disclaimer (English Summary)
 
-This is an **unofficial, personal, non-commercial** study aid for the CAAC CCAR-66R3 M2 aviation-maintenance license theory exam. It is **not affiliated with** CAAC, any testing center, ExamBao, or any training organization. Question banks, answers and explanations are compiled from public sources and **remain the property of their respective copyright holders**; they are provided for **personal study only** and **must not be used commercially**. Content accuracy is **not guaranteed** — always rely on official textbooks and current regulations. The software is provided **"AS IS"** without warranty of any kind. If you are a rights holder and believe content here infringes your rights, please open an issue and the material will be removed promptly.
+This is an **unofficial, personal, non-commercial** study aid for the CAAC CCAR-66R3 M2 aviation-maintenance license theory exam. It is **not affiliated with** CAAC, any testing center, any third-party question-bank platform, or any training organization. Question banks, answers and explanations are compiled from public sources and **remain the property of their respective copyright holders**; they are provided for **personal study only** and **must not be used commercially**. Content accuracy is **not guaranteed** — always rely on official textbooks and current regulations. The software is provided **"AS IS"** without warranty of any kind. If you are a rights holder and believe content here infringes your rights, please open an issue and the material will be removed promptly.

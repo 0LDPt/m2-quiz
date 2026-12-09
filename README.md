@@ -16,7 +16,7 @@
 一个**单文件、离线可用**的网页刷题工具 + 一个 Android APK：
 
 - `index.html`：直接双击用浏览器打开即可（数据已内嵌，不联网）
-- `apk/M2-Quiz-v1.0.apk`：Android 手机安装包（Android 5.0+，约 1.8 MB）
+- `apk/M2刷题.apk`：Android 手机安装包（Android 5.0+，约 1.8 MB）
 
 题库共 **5793 道单选题**（CCAR-66R3 及配套培训大纲 M2 模块的理论知识题），带**正确答案与解析**。
 
@@ -42,7 +42,7 @@
 下载 `index.html`，双击用 Chrome / Edge 打开。
 
 ### Android
-下载 `apk/M2-Quiz-v1.0.apk` 安装。首次安装需允许「安装未知来源应用」。
+下载 `apk/M2刷题.apk` 安装。首次安装需允许「安装未知来源应用」。
 
 - 包名 `com.m2.quiz`，versionCode 1，versionName 1.0，minSdk 21（Android 5.0）
 - 与 M9 刷题 App 包名不同，可同时安装
@@ -76,7 +76,7 @@ powershell -ExecutionPolicy Bypass -File tools/build-m2.ps1
 
 ```
 index.html            单文件网页（数据已内嵌）
-apk/M2-Quiz-v1.0.apk  Android 安装包
+apk/M2刷题.apk  Android 安装包
 data/questions.jsonl  题库原始数据（JSONL）
 tools/                采集 / 构建脚本
 ```

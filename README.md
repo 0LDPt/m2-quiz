@@ -69,18 +69,6 @@
 - `answer`：正确答案字母
 - `analysis`：解析（可能为空）
 
-## 自己构建
-
-```powershell
-# 1) 用模板 + 题库生成单文件网页
-python tools/build_m2.py            # 输出 index.html / quiz.html
-
-# 2) 打 APK（需要 JDK 17）
-powershell -ExecutionPolicy Bypass -File tools/build-m2.ps1
-```
-
-`tools/` 里还附了采集脚本（`collect-m2.ps1`，基于 UI 自动化从在线题库逐题抓取，仅用于个人备份学习资料）和网页模板 `template.html`。
-
 ## 目录
 
 ```
@@ -88,10 +76,9 @@ index.html            单文件网页（数据已内嵌）
 apk/M2刷题.apk         Android 安装包
 docs/                  题库文档（Word / Excel / CSV）
 data/questions.jsonl  题库原始数据（JSONL）
-tools/                采集 / 构建脚本
 ```
 
 ## 许可
 
-- 代码（HTML/JS/CSS、Python、PowerShell 脚本）：MIT，见 [LICENSE](LICENSE)
+- 代码（HTML/JS/CSS）：MIT，见 [LICENSE](LICENSE)
 - 题库与解析内容：版权归原权利人，仅限个人学习，禁止商用
